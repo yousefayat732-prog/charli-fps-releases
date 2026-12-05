@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "version": "0.25.5",
+  "version": "0.25.6",
   "platform": "windows-x64",
   "channel": "stable",
   "minimum_windows": "10.0",
-  "url": "https://github.com/yousefayat732-prog/charli-fps-releases/releases/download/v0.25.5/Charli-FPS-0.25.5-Setup-x64.exe",
-  "notes": "https://github.com/yousefayat732-prog/charli-fps-releases/releases/tag/v0.25.5",
-  "sha256": "57ed69f8a4e18e211043ed86013ec3233a1beb94ad0e633924f02ca329e6a2ee",
-  "length": 159479158,
-  "ed_signature": "KCXVC7FeCqF60c2hCJxGb7gkyNlNE/ZtqElWuzIQWQ2Fk7i7OdNHJ0CAIOjrwwazMIFQnb/QckAUI/bzDa8BDw=="
+  "url": "https://github.com/yousefayat732-prog/charli-fps-releases/releases/download/v0.25.6/Charli-FPS-0.25.6-Setup-x64.exe",
+  "notes": "https://github.com/yousefayat732-prog/charli-fps-releases/releases/tag/v0.25.6",
+  "sha256": "25886befb4b842d86b2d68efe51aa3fa3fc14e7689f3c3960e4e605985f190fe",
+  "length": 159478914,
+  "ed_signature": "OGXTKc1AQZdhfgLoZqzM1ADzeknR9AnVg/YhZASAV/hdkCUC7VJNarx/Zox27mHE6iiROjojZcUiOHg0oUbUCg=="
 }
